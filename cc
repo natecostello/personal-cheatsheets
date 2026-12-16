@@ -13,7 +13,7 @@ C-c              # stop / clear
 C-d C-d          # exit
 C-o              # transcript
 C-b              # run in bg
-C-t              # task list (if any)
+C-t              # tasks (if any)
 C-r              # history search
 C-g              # edit in $EDITOR
 C-s              # stash prompt
