@@ -53,6 +53,7 @@ v                # begin selection
 y                # yank
 C-v              # block select
 C-a ]            # paste buffer
+C-a y            # copy last command
 
 # Commands
 C-a :            # command prompt
