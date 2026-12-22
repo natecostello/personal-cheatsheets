@@ -1,0 +1,66 @@
+---
+tags: [ personal, ai ]
+syntax: bash
+---
+
+# Codex CLI
+
+# While Codex works
+Enter            # steer now
+Tab              # queue next
+S-Left           # edit queued msg
+Esc              # interrupt
+
+# In a session
+?                # key help
+Up / Down        # prompt history
+C-r              # search history
+C-j              # newline
+C-g              # edit in $EDITOR
+C-v              # paste image
+C-o              # copy last reply
+C-t              # transcript
+S-Up / S-Down    # effort up/down
+Esc Esc (empty)  # edit & fork
+
+# Prompt prefixes
+!cmd             # run shell cmd
+@path            # mention file
+$skill           # use skill
+/                # command menu
+
+# Commands
+/new             # new chat
+/clear           # clear & reset
+/rename NAME     # name session
+/resume          # pick session
+/fork            # branch chat
+/btw Q           # side question
+/compact         # free context
+/status          # config, tokens
+/model           # model, effort
+/permissions     # access, prompts
+/plan Q          # plan a task
+/diff            # show changes
+/review          # code review
+/init            # make AGENTS.md
+/agents          # switch chats
+/ps              # bg terminals
+/stop            # stop bg shells
+/copy            # copy menu
+/export FILE     # save Markdown
+/keymap          # edit shortcuts
+/exit            # quit
+
+# Shell
+codex -C DIR     # work in DIR
+codex -i IMG     # attach image
+codex --worktree # new worktree
+codex resume NAME
+codex resume --last
+codex fork --last
+codex agents     # browse chats
+codex exec "Q"   # run and exit
+codex review --uncommitted
+codex review --base main
+codex doctor     # diagnostics
