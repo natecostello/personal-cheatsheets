@@ -21,7 +21,7 @@ C-v              # paste image
 C-o              # copy last reply
 C-t              # transcript
 S-Up / S-Down    # effort up/down
-Esc Esc (empty)  # edit & fork
+Esc Esc (empty)  # rewind & edit
 
 # Prompt prefixes
 !cmd             # run shell cmd
